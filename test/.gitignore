@@ -1,0 +1,12 @@
+https://github.com/ps-shendre/Login-Application.git
+
+
+
+
+/bin/
+/target/
+/.settings/
+/.classpath
+/.project
+
+*.class
